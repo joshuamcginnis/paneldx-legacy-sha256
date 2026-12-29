@@ -1,0 +1,17 @@
+{
+  "name": "@paneldx/core",
+  "version": "0.0.0",
+  "private": true,
+  "description": "paneldx pack schema, validation, and shared result types",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  }
+}
