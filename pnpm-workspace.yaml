@@ -1,0 +1,9 @@
+packages:
+  - "packages/*"
+  - "packs/*"
+  - "examples/*"
+  - "apps/*"
+
+# Supply-chain posture: block postinstall scripts by default, avoid
+# freshly-published versions (minutes).
+minimumReleaseAge: 1440
